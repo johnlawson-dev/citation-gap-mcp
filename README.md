@@ -1,48 +1,66 @@
 # Citation Gap MCP
 
-Analyse websites for GEO (Generative Engine Optimisation) opportunities.
+Analyse webpages for GEO (Generative Engine Optimisation) opportunities.
 
-Citation Gap helps marketers, SEO professionals, agencies and developers understand the factors that influence whether content is likely to be cited by AI systems such as ChatGPT, Claude and Perplexity.
+Citation Gap helps marketers, SEO professionals, agencies and developers understand the factors that may influence whether content is cited by AI systems such as ChatGPT, Claude and Perplexity. It compares a target page with relevant competitors and turns the differences into practical recommendations.
 
-It identifies citation gaps between your website and competitors, then provides actionable recommendations to improve your content, authority signals and technical foundations for AI search.
+> Citation Gap evaluates citation potential and optimisation opportunities. It does not claim to measure current AI rankings, citations or visibility.
 
-## What is Citation Gap?
+## What Citation Gap examines
 
-AI systems increasingly answer questions by selecting information from websites and using those sources as citations.
-
-Citation Gap helps answer:
-
-> Why might AI systems cite competitors instead of my website?
-
-Rather than measuring current AI rankings or visibility, Citation Gap analyses the factors that may influence citation potential and highlights opportunities for improvement.
-
-The analysis identifies opportunities across:
-
-- Content quality and completeness
+- Content quality, completeness and information gain
 - Authority and trust signals
-- Entity understanding
-- Technical optimisation
-- Citation opportunities
-- Competitor differences
+- Entity clarity and structured data
+- Technical and on-page foundations
+- Answer-engine readiness
+- Differences between a page and its competitors
 
-## Features
+## Available workflows
 
-- GEO analysis
-- Competitor comparison
-- Citation gap identification
-- AI search optimisation recommendations
-- Hosted analysis reports
-- MCP integration
+- Audit a single webpage
+- Generate prioritised fixes
+- Compare a page with 1–6 competitors
+- Create a styled single-page report
+- Produce a complete hosted GEO report
+- Run focused technical, AEO, schema or information-gain reports
 
-## MCP Integration
+## Example request
 
-Citation Gap works with MCP-compatible AI clients.
+> Analyse `https://example.com/page` for the query `best accounting software for small businesses`. Compare it with these three competitor URLs and produce a full Citation Gap report.
 
-Use Citation Gap when you want to:
+Citation Gap returns useful findings in the conversation and, for report workflows, a link to a hosted report.
 
-- Analyse a website for a specific topic or keyword
-- Compare a website against competitors
-- Identify GEO optimisation opportunities
-- Generate actionable recommendations
+## Get started
 
-## Example Request
+1. Read [Getting started](docs/getting-started.md).
+2. Review the [MCP tool reference](docs/mcp-tools.md).
+3. Try a request from [Examples](docs/examples.md).
+4. Learn [how Citation Gap works](docs/how-it-works.md).
+
+The hosted MCP service requires Google authentication. This protects the service from anonymous, unmetered use.
+
+## Documentation
+
+- [What is a citation gap?](docs/what-is-citation-gap.md)
+- [GEO and AEO guide](docs/geo-aeo-guide.md)
+- [Methodology](docs/methodology.md)
+- [Use cases](docs/use-cases.md)
+- [Citation potential vs visibility](docs/citation-potential-vs-visibility.md)
+- [Reports](docs/reports.md)
+- [Authentication](docs/authentication.md)
+- [Privacy](PRIVACY.md)
+- [FAQ](docs/faq.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [Glossary](docs/glossary.md)
+
+## Public repository scope
+
+This repository documents the Citation Gap MCP service and its public interface. It does not contain the commercial analysis engine, scoring algorithms, prompts, crawler, report-generation code, internal APIs, customer systems, database details or secrets.
+
+## Support and security
+
+Use GitHub Issues for documentation problems and feature suggestions. See [SUPPORT.md](SUPPORT.md) for help and [SECURITY.md](SECURITY.md) for private vulnerability reporting.
+
+## Licence
+
+The public documentation and examples are provided under the terms in [LICENSE](LICENSE). The hosted Citation Gap service and its private implementation are not licensed by this repository.

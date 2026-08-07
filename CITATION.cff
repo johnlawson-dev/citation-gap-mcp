@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference Citation Gap MCP, please cite it using this metadata."
+title: "Citation Gap MCP"
+type: software
+authors:
+  - family-names: "Lawson"
+    given-names: "John"
+repository-code: "https://github.com/johnlawson-dev/citation-gap-mcp"
+url: "https://citationgap.johnlawson.dev"
+license: LicenseRef-Citation-Gap-Public-Documentation
+date-released: 2026-08-07
+keywords:
+  - GEO
+  - AEO
+  - generative engine optimisation
+  - AI search
+  - MCP
+  - citation gap
