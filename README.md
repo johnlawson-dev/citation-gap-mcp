@@ -1,2 +1,2 @@
 # citation-gap-mcp
-MCP server for GEO (Generative Engine Optimisation) analysis. Identify why websites are cited, or missed, by AI search engines like ChatGPT, Claude and Perplexity.
+Citation Gap helps marketers, SEO professionals and developers understand what makes content more likely to be cited by AI systems like ChatGPT, Claude and Perplexity and identify the improvements needed to compete.
