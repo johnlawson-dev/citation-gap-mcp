@@ -23,12 +23,13 @@ Citation Gap helps marketers, SEO professionals, agencies and developers underst
 - Create a styled single-page report
 - Produce a complete hosted GEO report
 - Run focused technical, AEO, schema or information-gain reports
-- 
+  
 ## See Citation Gap in action
 
 This public example analyses a developer-documentation page against five competing resources, identifying missing content, weak evidence, technical issues and prioritised opportunities.
 
 <img width="1757" height="1109" alt="screencapture-citationgap" src="https://github.com/user-attachments/assets/122734f5-df08-403d-9166-fd1622d89008" />
+
 [View the complete interactive Citation Gap report](https://citationgap.johnlawson.dev/r/23038ef73ea9)
 
 > Independent demonstration using publicly accessible webpages. Citation Gap is not affiliated with or endorsed by the organisations analysed.
