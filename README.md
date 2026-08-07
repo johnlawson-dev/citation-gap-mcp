@@ -25,6 +25,7 @@ Citation Gap helps marketers, SEO professionals, agencies and developers underst
 - Run focused technical, AEO, schema or information-gain reports
 
 ## Example request
+<img width="1757" height="1109" alt="screencapture-citationgap" src="https://github.com/user-attachments/assets/122734f5-df08-403d-9166-fd1622d89008" />
 
 > Analyse `https://example.com/page` for the query `best accounting software for small businesses`. Compare it with these three competitor URLs and produce a full Citation Gap report.
 
