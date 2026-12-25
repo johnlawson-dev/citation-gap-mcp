@@ -1,5 +1,7 @@
 # Citation Gap MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johnlawson-dev-citation-gap-mcp-0002ef9b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johnlawson-dev-citation-gap-mcp-0002ef9b)
+
 Analyse webpages for GEO (Generative Engine Optimisation) opportunities.
 
 Citation Gap helps marketers, SEO professionals, agencies and developers understand the factors that may influence whether content is cited by AI systems such as ChatGPT, Claude and Perplexity. It compares a target page with relevant competitors and turns the differences into practical recommendations.
